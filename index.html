@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovArb - Government Procurement Intelligence Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Inter',sans-serif;background-color:#0B1426;color:white;line-height:1.6}.container{max-width:1200px;margin:0 auto;padding:0 20px}.section{padding:80px 0}.section:nth-child(even){background-color:#0F1729}h1,h2,h3{font-family:'DM Sans',sans-serif;font-weight:700}h1{font-size:clamp(2.5rem,5vw,4rem);line-height:1.2;margin-bottom:1.5rem}h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:2rem;text-align:center}h3{font-size:1.5rem;margin-bottom:1rem}p{font-size:1.125rem;margin-bottom:1.5rem;opacity:0.9}.btn{display:inline-block;padding:16px 32px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.125rem;transition:all .3s ease;border:none;cursor:pointer;font-family:inherit}.btn-primary{background-color:#2563EB;color:white}.btn-primary:hover{background-color:#1d4ed8;transform:translateY(-2px);box-shadow:0 10px 25px rgba(37,99,235,.3)}.btn-secondary{background-color:transparent;color:#2563EB;border:2px solid #2563EB}.btn-secondary:hover{background-color:#2563EB;color:white}.nav{position:fixed;top:0;left:0;right:0;z-index:1000;background-color:rgba(11,20,38,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(37,99,235,.2)}.nav-container{display:flex;justify-content:space-between;align-items:center;padding:20px;max-width:1200px;margin:0 auto}.logo{font-family:'DM Sans',sans-serif;font-size:1.5rem;font-weight:700;color:#2563EB}.hero{padding:140px 0 80px;text-align:center}.hero-subtitle{font-size:1.5rem;margin-bottom:2rem;color:#F1F5F9}.counter{font-size:2.5rem;font-weight:700;color:#2563EB;margin:2rem 0;font-family:'DM Sans',sans-serif}.cta-buttons{display:flex;gap:1rem;justify-content:center;margin-top:3rem;flex-wrap:wrap}.problem-example{background-color:#F1F5F9;color:#0B1426;padding:2rem;border-radius:12px;margin:2rem 0;border-left:4px solid #2563EB}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;margin:3rem 0}.step{text-align:center;padding:2rem;border-radius:12px;background-color:rgba(37,99,235,.05);border:1px solid rgba(37,99,235,.2)}.step-icon{width:80px;height:80px;background-color:#2563EB;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2rem}.demo-table{background-color:#0F172A;border-radius:12px;overflow:hidden;margin:3rem 0;box-shadow:0 25px 50px rgba(0,0,0,.5)}.demo-header{background-color:#1e293b;padding:1rem 1.5rem;font-family:'DM Sans',sans-serif;font-weight:600;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #334155}.demo-header .live-dot{width:8px;height:8px;background:#22c55e;border-radius:50%;display:inline-block;margin-right:8px;animation:pulse 2s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}.demo-content{font-family:'Courier New',monospace;font-size:.875rem;padding:0;overflow-x:auto}.demo-row{display:grid;grid-template-columns:1.2fr 2fr .8fr .8fr .6fr .5fr .5fr;gap:.5rem;padding:.75rem 1.5rem;border-bottom:1px solid #1e293b;align-items:center}.demo-row:last-child{border-bottom:none}.demo-row.header-row{color:#64748b;font-weight:600;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;background:#1e293b}.score-high{color:#22c55e;font-weight:600}.score-medium{color:#eab308;font-weight:600}.markup{color:#f97316;font-weight:600}.pricing-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin:3rem 0}.pricing-card{background-color:rgba(241,245,249,.05);border:1px solid rgba(37,99,235,.2);border-radius:12px;padding:2.5rem;text-align:center;position:relative;transition:all .3s ease}.pricing-card:hover{transform:translateY(-8px);box-shadow:0 25px 50px rgba(37,99,235,.2);border-color:#2563EB}.pricing-card.featured{border-color:#2563EB;background-color:rgba(37,99,235,.1)}.pricing-card.featured::before{content:"Most Popular";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background-color:#2563EB;color:white;padding:6px 20px;border-radius:20px;font-size:.875rem;font-weight:600}.pricing-title{font-size:1.5rem;margin-bottom:1rem}.pricing-price{font-size:3rem;font-weight:700;color:#2563EB;margin-bottom:.5rem}.pricing-period{opacity:.7;margin-bottom:2rem;font-size:.9rem}.pricing-features{list-style:none;margin-bottom:2rem;text-align:left}.pricing-features li{padding:.5rem 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}.pricing-features li::before{content:"✓";color:#22c55e;font-weight:bold;margin-right:.5rem}.faq{max-width:800px;margin:3rem auto}.faq-item{border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:1rem}.faq-question{width:100%;background:none;border:none;color:white;font-size:1.125rem;font-weight:600;padding:1.5rem 0;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:inherit}.faq-question:hover{color:#2563EB}.faq-arrow{transition:transform .3s ease;font-size:1.5rem}.faq-answer{padding:0 0 1.5rem;opacity:.8;display:none;font-size:1rem}.faq-answer.active{display:block}.cta-section{text-align:center;padding:80px 0;background:linear-gradient(135deg,#0B1426 0%,#1e293b 100%)}.email-signup{max-width:500px;margin:2rem auto;display:flex;gap:1rem}.email-input{flex:1;padding:16px;border:1px solid rgba(37,99,235,.3);border-radius:8px;background-color:rgba(241,245,249,.1);color:white;font-size:1rem;font-family:inherit}.email-input::placeholder{color:rgba(255,255,255,.5)}.footer{background-color:#080e1a;padding:40px 0;text-align:center;border-top:1px solid rgba(37,99,235,.2)}.footer-links{display:flex;justify-content:center;gap:2rem;margin-bottom:1rem;flex-wrap:wrap}.footer-links a{color:rgba(255,255,255,.7);text-decoration:none;transition:color .3s ease;font-size:.9rem}.footer-links a:hover{color:#2563EB}.annual-badge{display:inline-block;background:#22c55e;color:white;font-size:.75rem;padding:4px 10px;border-radius:12px;margin-top:.5rem;font-weight:600}@media(max-width:768px){.container{padding:0 16px}.section{padding:60px 0}.cta-buttons{flex-direction:column;align-items:center}.email-signup{flex-direction:column}.demo-row{font-size:.7rem;gap:.3rem;padding:.5rem 1rem}.steps{grid-template-columns:1fr}.pricing-cards{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">⬡ GovArb</div>
+            <a href="#cta" class="btn btn-primary" style="padding:10px 24px;font-size:.9rem">Get Early Access</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>The Government Overpays.<br>You Profit.</h1>
+            <p class="hero-subtitle">AI scans 1.2M+ federal contracts to find COTS arbitrage opportunities.</p>
+            <div class="counter" id="counter">$0</div>
+            <p style="opacity:.6;font-size:1rem;margin-top:-.5rem">in overpriced contracts found</p>
+            <div class="cta-buttons">
+                <a href="#demo" class="btn btn-primary">See Live Demo</a>
+                <a href="#pricing" class="btn btn-secondary">View Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="problem">
+        <div class="container">
+            <h2>The $140B Problem</h2>
+            <p style="text-align:center;font-size:1.25rem;max-width:800px;margin:0 auto 3rem">
+                The U.S. government spends <strong>$700B+ annually</strong> on procurement. The GAO estimates <strong>15-20% overspend</strong> on Commercial Off-The-Shelf products. That's $140 billion in arbitrage opportunities — hiding in plain sight.
+            </p>
+            
+            <div class="problem-example">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+                    <div>
+                        <p style="font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5rem;opacity:.6">Government paid</p>
+                        <p style="font-size:2.5rem;font-weight:700;margin-bottom:0;color:#dc2626">$1,280</p>
+                        <p style="font-size:.9rem;opacity:.7;margin-bottom:0">Connector Plug, Electrical — Contract SPE4A525F8346</p>
+                    </div>
+                    <div style="font-size:2rem;font-weight:700;color:#2563EB">→</div>
+                    <div>
+                        <p style="font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5rem;opacity:.6">DigiKey price</p>
+                        <p style="font-size:2.5rem;font-weight:700;margin-bottom:0;color:#22c55e">$14.80</p>
+                        <p style="font-size:.9rem;opacity:.7;margin-bottom:0">Same part. Commercial catalog. In stock.</p>
+                    </div>
+                    <div style="text-align:center;background:#0B1426;padding:1.5rem 2rem;border-radius:12px">
+                        <p style="font-size:3rem;font-weight:700;margin-bottom:0;color:#2563EB">86x</p>
+                        <p style="font-size:.85rem;opacity:.7;margin-bottom:0">markup</p>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align:center;opacity:.6;font-size:.95rem;margin-top:2rem">Most vendors don't know these opportunities exist because the data is buried across federal databases.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>How It Works</h2>
+            <p style="text-align:center;max-width:600px;margin:0 auto 2rem;opacity:.7">Three steps from data to dollars.</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">📡</div>
+                    <h3>1. Scan</h3>
+                    <p style="font-size:1rem">We continuously scan USAspending.gov, FPDS.gov, and SAM.gov — pulling 1.2M+ contract awards and enriching them with vendor and competition data.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">🤖</div>
+                    <h3>2. Analyze</h3>
+                    <p style="font-size:1rem">AI cross-references every line item against commercial catalogs (DigiKey, Mouser, industrial distributors) and scores each opportunity by markup, competition, and ease of entry.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">💰</div>
+                    <h3>3. Profit</h3>
+                    <p style="font-size:1rem">You get scored opportunities with markup analysis, competition intel, and auto-generated CMMC-compliant proposal templates. Undercut by 40%, still make 6x margins.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="demo">
+        <div class="container">
+            <h2>Live Scanner Output</h2>
+            <p style="text-align:center;max-width:600px;margin:0 auto 1rem;opacity:.7">Real opportunities found this week. Updated daily.</p>
+            <div class="demo-table">
+                <div class="demo-header">
+                    <span><span class="live-dot"></span> GovArb Scanner v2.1 — Federal COTS Arbitrage</span>
+                    <span style="opacity:.5;font-size:.85rem">Last scan: 2 hours ago</span>
+                </div>
+                <div class="demo-content">
+                    <div class="demo-row header-row">
+                        <span>Contract ID</span>
+                        <span>Item</span>
+                        <span>Govt Price</span>
+                        <span>Commercial</span>
+                        <span>Markup</span>
+                        <span>Bidders</span>
+                        <span>Score</span>
+                    </div>
+                    <div class="demo-row">
+                        <span style="color:#64748b">SPE4A525F8346</span>
+                        <span>Connector Plug, Electrical</span>
+                        <span>$47,200</span>
+                        <span style="color:#22c55e">$548</span>
+                        <span class="markup">86x</span>
+                        <span>1</span>
+                        <span class="score-high">97</span>
+                    </div>
+                    <div class="demo-row">
+                        <span style="color:#64748b">W56KGZ25P0892</span>
+                        <span>Circuit Breaker, Aircraft</span>
+                        <span>$3,400</span>
+                        <span style="color:#22c55e">$287</span>
+                        <span class="markup">12x</span>
+                        <span>1</span>
+                        <span class="score-high">91</span>
+                    </div>
+                    <div class="demo-row">
+                        <span style="color:#64748b">FA8501-25-C-0024</span>
+                        <span>Ruggedized Tablet</span>
+                        <span>$71,000</span>
+                        <span style="color:#22c55e">$3,200</span>
+                        <span class="markup">22x</span>
+                        <span>1</span>
+                        <span class="score-high">88</span>
+                    </div>
+                    <div class="demo-row">
+                        <span style="color:#64748b">N00024-25-F-8891</span>
+                        <span>Cable Assembly, Mil-Spec</span>
+                        <span>$940</span>
+                        <span style="color:#22c55e">$31</span>
+                        <span class="markup">30x</span>
+                        <span>1</span>
+                        <span class="score-high">85</span>
+                    </div>
+                    <div class="demo-row">
+                        <span style="color:#64748b">W91CRB25P0445</span>
+                        <span>Battery, Lithium Ion</span>
+                        <span>$8,200</span>
+                        <span style="color:#22c55e">$420</span>
+                        <span class="markup">20x</span>
+                        <span>1</span>
+                        <span class="score-medium">79</span>
+                    </div>
+                    <div class="demo-row">
+                        <span style="color:#64748b">SPE7L325P3876</span>
+                        <span>Power Supply, AC/DC</span>
+                        <span>$12,800</span>
+                        <span style="color:#22c55e">$890</span>
+                        <span class="markup">14x</span>
+                        <span>2</span>
+                        <span class="score-medium">72</span>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align:center;opacity:.4;font-size:.85rem">Showing 6 of 340 opportunities found. Scores based on markup ratio, competition level, and set-aside status.</p>
+        </div>
+    </section>
+
+    <section class="section" id="pricing">
+        <div class="container">
+            <h2>Pricing</h2>
+            <p style="text-align:center;max-width:600px;margin:0 auto 1rem;opacity:.7">Choose the plan that matches your pipeline.</p>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Starter</h3>
+                    <div class="pricing-price">$99</div>
+                    <p class="pricing-period">/month</p>
+                    <ul class="pricing-features">
+                        <li>Weekly opportunity report</li>
+                        <li>Top 50 opportunities</li>
+                        <li>Email delivery (PDF)</li>
+                        <li>Basic markup analysis</li>
+                        <li>3 NAICS categories</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-secondary" style="width:100%;text-align:center">Get Started</a>
+                    <div class="annual-badge">Annual: $990/yr (2 months free)</div>
+                </div>
+                <div class="pricing-card featured">
+                    <h3 class="pricing-title">Professional</h3>
+                    <div class="pricing-price">$499</div>
+                    <p class="pricing-period">/month</p>
+                    <ul class="pricing-features">
+                        <li>Real-time alerts</li>
+                        <li>Unlimited scans</li>
+                        <li>Proposal template generator</li>
+                        <li>Competition analysis</li>
+                        <li>All NAICS categories</li>
+                        <li>Historical pricing data</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-primary" style="width:100%;text-align:center">Get Started</a>
+                    <div class="annual-badge">Annual: $4,990/yr (2 months free)</div>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Enterprise</h3>
+                    <div class="pricing-price">$2,000</div>
+                    <p class="pricing-period">/month</p>
+                    <ul class="pricing-features">
+                        <li>Everything in Professional</li>
+                        <li>White-glove onboarding</li>
+                        <li>Custom NAICS filtering</li>
+                        <li>Dedicated analyst</li>
+                        <li>Full API access</li>
+                        <li>CMMC compliance toolkit</li>
+                        <li>SAM.gov registration assistance</li>
+                        <li>Phone support</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-secondary" style="width:100%;text-align:center">Contact Sales</a>
+                    <div class="annual-badge">Annual: $20,000/yr (2 months free)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Is this legal?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Absolutely. All data comes from public federal procurement databases — USAspending.gov, FPDS.gov, and SAM.gov. These systems were created specifically to provide transparency into government spending. We simply make the data actionable. Competing for government contracts is how the system is designed to work.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How accurate are the markup estimates?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        We cross-reference government award prices against current commercial catalog pricing from DigiKey, Mouser, and major industrial distributors. Prices reflect real-time market rates. Some mil-spec items have legitimate cost premiums for testing and certification — our scoring algorithm accounts for this by adjusting confidence levels.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Do I need to be a registered government contractor?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Yes — to bid on federal contracts, you need an active SAM.gov registration. Registration is free and typically takes 2-4 weeks. Our Enterprise plan includes SAM.gov registration assistance. For micro-purchases under $10,000, the process is simplified and can start immediately.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How quickly can I start bidding on contracts?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        If you already have SAM.gov registration, you can start the same day. Our proposal template generator creates CMMC 2.0 compliant bid documents automatically. For new vendors, factor in 2-4 weeks for SAM registration, then you're ready to go. Many of our users land their first contract within 30 days.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <h2>Get Early Access</h2>
+            <p style="opacity:.7;max-width:500px;margin:0 auto 1rem">Join 340+ contractors already finding overpriced government contracts.</p>
+            <div class="email-signup">
+                <input type="email" class="email-input" placeholder="Enter your email">
+                <button class="btn btn-primary" style="white-space:nowrap">Get Access</button>
+            </div>
+            <p style="opacity:.3;font-size:.85rem;margin-top:1rem">No credit card required. Free 7-day trial on all plans.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Documentation</a>
+                <a href="#">Contact</a>
+            </div>
+            <p style="opacity:.3;font-size:.85rem;margin-bottom:.5rem">Built with AI. Powered by public data.</p>
+            <p style="opacity:.2;font-size:.75rem">© 2026 GovArb. All rights reserved. Not affiliated with the U.S. government.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleFaq(btn){const a=btn.nextElementSibling;const arrow=btn.querySelector('.faq-arrow');if(a.classList.contains('active')){a.classList.remove('active');arrow.textContent='+'}else{document.querySelectorAll('.faq-answer').forEach(e=>e.classList.remove('active'));document.querySelectorAll('.faq-arrow').forEach(e=>e.textContent='+');a.classList.add('active');arrow.textContent='−'}}
+
+        function animateCounter(){const el=document.getElementById('counter');const target=4200000000;const duration=2000;const start=performance.now();function update(now){const elapsed=now-start;const progress=Math.min(elapsed/duration,1);const eased=1-Math.pow(1-progress,3);const current=Math.floor(target*eased);el.textContent='$'+current.toLocaleString();if(progress<1)requestAnimationFrame(update);else el.textContent='$4.2B+'}requestAnimationFrame(update)}
+
+        const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){animateCounter();observer.unobserve(entry.target)}})},{threshold:0.5});
+        observer.observe(document.getElementById('counter'));
+    </script>
+</body>
+</html>
